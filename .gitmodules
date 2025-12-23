@@ -1,0 +1,9 @@
+[submodule "TeamProject"]
+	path = TeamProject
+	url = https://github.com/flexnocringe/Accenture-Baltics-Test-Automation-Team-Project.git
+[submodule "CucumberTasks"]
+	path = CucumberTasks
+	url = https://github.com/flexnocringe/Accenture-Test-Automation-Bootcamp-Cucumber-Tasks.git
+[submodule "SeleniumTasks"]
+	path = SeleniumTasks
+	url = https://github.com/flexnocringe/Accenture-Baltics-Test-Automation-Bootcamp-Selenium-Tasks.git
